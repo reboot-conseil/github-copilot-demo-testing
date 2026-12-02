@@ -1,0 +1,7 @@
+node_modules/
+bruno/resultats.html
+bruno/resultats.json
+playwright-report/
+test-results/
+.github/hooks/journal-outils.log
+.env

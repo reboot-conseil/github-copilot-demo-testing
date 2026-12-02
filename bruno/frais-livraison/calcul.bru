@@ -1,0 +1,23 @@
+meta {
+  name: calcul
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/api/frais?montant={{montant}}&livraison={{livraison}}&client={{client}}
+  body: none
+  auth: none
+}
+
+tests {
+  // Une ligne de cas.csv = une itération ; ses colonnes se lisent ici.
+  const ligne = bru.runner.iterationData;
+  const attendu = Number(ligne.get("frais_attendus"));
+  const cas = `${ligne.get("montant")} € · ${ligne.get("livraison")} · ${ligne.get("client")}`;
+
+  test(`frais conformes à la table (${cas})`, function () {
+    expect(res.getStatus()).to.equal(200);
+    expect(res.getBody().frais).to.equal(attendu);
+  });
+}

@@ -1,0 +1,11 @@
+montant,livraison,client,frais_attendus
+30,standard,non_premium,4.9
+30,standard,premium,0
+60,standard,non_premium,0
+60,standard,premium,0
+30,express,non_premium,9.9
+30,express,premium,4.95
+60,express,non_premium,9.9
+60,express,premium,4.95
+49.99,standard,non_premium,4.9
+50,standard,non_premium,0

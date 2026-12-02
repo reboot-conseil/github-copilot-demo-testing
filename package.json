@@ -1,0 +1,16 @@
+{
+  "name": "formation-testing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dépôt d'essai de la formation IA agentique pour les testeurs (données fictives)",
+  "scripts": {
+    "api": "node api-demo/server.js",
+    "gate1": "node .github/skills/conception-table-decision/verifier-table.js",
+    "bruno": "node bruno/lancer.js",
+    "e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@usebruno/cli": "^4.4.0"
+  }
+}
