@@ -9,7 +9,7 @@ description: "Génère tous les cas d'une table de décision validée (dossier r
 Une table validée du dossier references/ : Règle | une colonne par condition | résultat | Source.
 
 ## Sortie (format imposé)
-Le fichier bruno/cas.csv, sans commentaire ni ligne vide. Ses colonnes sont les variables
+Le fichier bruno/cas.csv, écrit à neuf (s'il existe déjà, ne pars pas de son contenu : remplace-le), sans commentaire ni ligne vide. Ses colonnes sont les variables
 de la requête Bruno (bruno/frais-livraison/calcul.bru), puis le résultat attendu :
 
     montant,livraison,client,frais_attendus
